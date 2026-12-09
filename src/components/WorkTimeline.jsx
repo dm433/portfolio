@@ -1,3 +1,5 @@
+import { sitePath } from "../lib/site-path";
+
 // A vertical timeline of jobs, newest first.
 // Takes the same `experiences` list as WorkWidget, so pages can share one data array.
 // Each item may also have an optional `description`.
@@ -29,7 +31,7 @@ export default function WorkTimeline({ experiences, limit }) {
                 alt=""
                 className="h-9 w-9 shrink-0 rounded-lg bg-zinc-50 object-contain p-1 dark:bg-zinc-800"
                 height="36"
-                src={experience.logo}
+                src={sitePath(experience.logo)}
                 width="36"
               />
             )}

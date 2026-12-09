@@ -1,3 +1,5 @@
+import { sitePath } from "../lib/site-path";
+
 export default function WorkWidget({ title, content, experiences }) {
   return (
     <section
@@ -15,7 +17,7 @@ export default function WorkWidget({ title, content, experiences }) {
           >
             <img
               className="h-9 w-9 shrink-0 rounded-lg bg-zinc-50 object-contain p-1 dark:bg-zinc-800"
-              src={experience.logo}
+              src={sitePath(experience.logo)}
               alt={`${experience.organization} logo`}
               width="36"
               height="36"

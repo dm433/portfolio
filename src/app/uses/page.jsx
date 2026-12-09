@@ -105,7 +105,7 @@ export default function Uses() {
                   <span className="uses-logo-tile">
                     <img
                       className="uses-logo"
-                      src={item.logo}
+                      src={sitePath(item.logo)}
                       alt=""
                       width="32"
                       height="32"
@@ -124,3 +124,5 @@ export default function Uses() {
     </main>
   );
 }
+import { sitePath } from "../../lib/site-path";
+

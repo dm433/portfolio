@@ -1,11 +1,15 @@
 "use client";
 
 import { usePathname } from "next/navigation";
+import { sitePath } from "../lib/site-path";
 
 export default function Navbar({ options }) {
   const pathname = usePathname();
 
-  const isActive = (path) => (path === "/" ? pathname === "/" : pathname.startsWith(path));
+  const isActive = (path) => {
+    const route = sitePath(path);
+    return path === "/" ? pathname === route || pathname === `${route}/` : pathname.startsWith(route);
+  };
 
   return (
     <nav className="navbar-pill" data-testid="nav">
@@ -14,7 +18,7 @@ export default function Navbar({ options }) {
           <li key={option.path}>
             <a
               className={`nav-link${isActive(option.path) ? " active" : ""}`}
-              href={option.path}
+              href={sitePath(option.path)}
               aria-current={isActive(option.path) ? "page" : undefined}
             >
               {option.label}
@@ -28,7 +32,7 @@ export default function Navbar({ options }) {
         <ul className="nav-menu-list">
           {options.map((option) => (
             <li key={option.path}>
-              <a href={option.path}>{option.label}</a>
+              <a href={sitePath(option.path)}>{option.label}</a>
             </li>
           ))}
         </ul>

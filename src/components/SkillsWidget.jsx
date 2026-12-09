@@ -1,3 +1,5 @@
+import { sitePath } from "../lib/site-path";
+
 export default function SkillsWidget({ title, content, skills }) {
   return (
     <section
@@ -16,7 +18,7 @@ export default function SkillsWidget({ title, content, skills }) {
             <div className="flex items-center gap-3">
               <img
                 className="h-6 w-6 shrink-0 object-contain"
-                src={skill.icon}
+                src={sitePath(skill.icon)}
                 alt=""
                 width="24"
                 height="24"

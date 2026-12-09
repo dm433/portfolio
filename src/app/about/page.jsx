@@ -11,7 +11,7 @@ export default function About() {
   return (
     <main className="page">
       <section className="hero">
-        <img className="avatar" src="/me.png" alt="Caden Brisko" />
+        <img className="avatar" src={sitePath("/me.png")} alt="Caden Brisko" />
         <h1 className="hero-title">About me</h1>
         <p className="hero-subtitle">
           A short version of who I am and what I am working on.
@@ -19,7 +19,7 @@ export default function About() {
       </section>
 
       <div className="about-grid">
-        <img className="about-photo" src="/me.png" alt="Caden Brisko" />
+        <img className="about-photo" src={sitePath("/me.png")} alt="Caden Brisko" />
         <div className="about-body">
           <p>
             I am Caden Brisko, an information technology student at Ensign College
@@ -52,3 +52,4 @@ export default function About() {
     </main>
   );
 }
+import { sitePath } from "../../lib/site-path";
