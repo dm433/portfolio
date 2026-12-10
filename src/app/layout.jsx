@@ -18,8 +18,8 @@ const navOptions = [
 ];
 
 const footerLinks = [
-  { title: "GitHub", url: "https://github.com/CBrisko" },
-  { title: "LinkedIn", url: "https://www.linkedin.com/in/caden-brisko/" },
+  { title: "GitHub->", url: "https://github.com/dm433/" },
+  { title: "LinkedIn", url: "https://www.linkedin.com/in/dan-mejia/" },
   { title: "Email", url: "mailto:caden.brisko@example.com" },
 ];
 
@@ -29,7 +29,11 @@ export default function RootLayout({ children }) {
       <body>
         <ThemeProvider>
           <header className="mx-auto mb-7 flex w-full max-w-[1100px] items-center justify-between gap-4 px-5 pt-5 sm:px-8 lg:px-10">
-            <Link href="/" className="shrink-0 text-sm font-semibold tracking-tight text-zinc-900 dark:text-white" aria-label="Caden Brisko home">
+            <Link
+              href="/"
+              className="shrink-0 text-sm font-semibold tracking-tight text-zinc-900 dark:text-white"
+              aria-label="Caden Brisko home"
+            >
               Caden Brisko<span className="text-teal-600 dark:text-teal-300">.</span>
             </Link>
             <div className="flex items-center gap-3 sm:gap-5">
