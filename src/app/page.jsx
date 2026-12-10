@@ -65,8 +65,10 @@ export default function Home() {
             Daniel Mejia
           </h1>
           <p className="mt-4 max-w-2xl text-left text-base leading-7 text-zinc-600 dark:text-zinc-300">
-            I am an SDET focused on building reliable, high-quality software.<br />
-            I am expanding my coding skills through hands-on projects.<br />
+            I am an SDET focused on building reliable, high-quality software.
+            <br />
+            I am expanding my coding skills through hands-on projects.
+            <br />
             My goal is to grow into a Software Developer role.
           </p>
           <nav className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm" aria-label="Profile links">

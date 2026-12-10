@@ -6,8 +6,8 @@ import Footer from "../components/Footer";
 import "./globals.css";
 
 export const metadata = {
-  title: "Caden Brisko — Portfolio",
-  description: "Portfolio of Caden Brisko: home, about, projects, and tools I use.",
+  title: "Daniel Mejia — Portfolio",
+  description: "Portfolio of Daniel Mejia: home, about, projects, and tools I use.",
 };
 
 const navOptions = [
@@ -20,7 +20,7 @@ const navOptions = [
 const footerLinks = [
   { title: "GitHub->", url: "https://github.com/dm433/" },
   { title: "LinkedIn", url: "https://www.linkedin.com/in/dan-mejia/" },
-  { title: "Email", url: "mailto:caden.brisko@example.com" },
+  { title: "Email", url: "mailto:okeydaniel22@gmail.com" },
 ];
 
 export default function RootLayout({ children }) {
@@ -32,9 +32,9 @@ export default function RootLayout({ children }) {
             <Link
               href="/"
               className="shrink-0 text-sm font-semibold tracking-tight text-zinc-900 dark:text-white"
-              aria-label="Caden Brisko home"
+              aria-label="Daniel Mejia home"
             >
-              Caden Brisko<span className="text-teal-600 dark:text-teal-300">.</span>
+              Daniel Mejia<span className="text-teal-600 dark:text-teal-300">.</span>
             </Link>
             <div className="flex items-center gap-3 sm:gap-5">
               <Navbar options={navOptions} />
